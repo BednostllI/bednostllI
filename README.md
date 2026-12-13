@@ -1,16 +1,43 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.png" alt="Kriptosha — Python · TypeScript · automation" width="100%">
+</p>
 
-<!--
-**BednostllI/bednostllI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне / About
 
-Here are some ideas to get you started:
+Пишу ботов, бэкенды и небольшие инструменты, которые решают конкретную задачу. Люблю проекты, где меньше магии: понятный код, честные ограничения и работающий результат.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> I build bots, backends, and small tools that solve a concrete problem. I prefer projects with less magic: readable code, honest limitations, and a result that works.
+
+## Стек / Stack
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+</p>
+
+## Подход / Approach
+
+- **Конкретика вместо общих слов.** Если что-то не проверено или не работает — так и написано.
+- **Сначала рабочая версия, потом улучшения.** Без преждевременной архитектуры.
+- **Ограничения видны.** В README, а не только в голове автора.
+
+> **Concrete over vague.** If something is unverified or broken, it says so. **Working first, polish later.** No premature architecture. **Limitations are visible** in the README, not just in the author's head.
+
+## GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&locale=ru">
+    <img height="165" alt="Статистика GitHub" src="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=default&locale=ru">
+  </picture>
+</p>
+
+---
+
+<p align="center"><sub>Спасибо, что заглянули · Thanks for stopping by</sub></p>
