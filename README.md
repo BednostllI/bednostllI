@@ -4,9 +4,9 @@
 
 ## Обо мне / About
 
-Пишу ботов, бэкенды и небольшие инструменты, которые решают конкретную задачу. Люблю проекты, где меньше магии: понятный код, честные ограничения и работающий результат.
+Учусь кодить, вайбкодю и делаю разное — ботов, сайты, скрипты и всё, что покажется интересным. Берусь и за коммерческие заказы. В профиле — мои проекты и эксперименты.
 
-> I build bots, backends, and small tools that solve a concrete problem. I prefer projects with less magic: readable code, honest limitations, and a result that works.
+I’m learning to code, vibe-coding, and building all kinds of things — bots, websites, scripts, and whatever else seems interesting. I’m open to paid work too. This profile is where I share my projects and experiments.
 
 ## Стек / Stack
 
