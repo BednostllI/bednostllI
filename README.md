@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Kriptosha — Python · TypeScript · automation" width="100%">
+  <img src="assets/banner.svg" alt="Аниме-персонаж смотрит на ночной город с фиолетовыми неоновыми огнями / Anime character overlooking a nighttime city with purple neon lights" width="100%">
 </p>
 
 ## Обо мне / About
 
-Учусь кодить, вайбкодю и делаю разное — ботов, сайты, скрипты и всё, что покажется интересным. Берусь и за коммерческие заказы. В профиле — мои проекты и эксперименты.
+Учусь программировать, экспериментирую с вайб-кодингом и делаю разное: ботов, сайты, скрипты и всё, что кажется интересным. Берусь и за коммерческие заказы. В профиле делюсь своими проектами и экспериментами.
 
-I’m learning to code, vibe-coding, and making all kinds of things — bots, websites, scripts, and whatever else seems interesting. I take on paid projects too. This profile is where I share my projects and experiments.
+I’m learning to code, experimenting with vibe coding, and building all kinds of things: bots, websites, scripts, and whatever else catches my interest. I also take on paid projects. Here I share my projects and experiments.
 
 ## Стек / Stack
 
@@ -23,12 +23,12 @@ I’m learning to code, vibe-coding, and making all kinds of things — bots, we
 
 ## Подход / Approach
 
-- **Конкретика вместо общих слов.** Если что-то не проверено или не работает — так и написано.  
-  **Straightforward, not vague.** If something hasn’t been tested or doesn’t work, I say so.
-- **Сначала рабочая версия, потом улучшения.** Без преждевременной архитектуры.  
-  **Working version first, improvements later.** No overengineering before it’s needed.
-- **Ограничения видны.** В README, а не только в голове автора.  
-  **Limitations are out in the open.** In the README, not just in my head.
+- **По делу, без общих слов.** Если что-то не проверено или не работает, я так и пишу.  
+  **Clear and specific.** If something hasn’t been tested or doesn’t work, I say so.
+- **Сначала рабочая версия, потом доработки.** Без архитектуры ради архитектуры.  
+  **Working version first, refinements later.** No architecture for its own sake.
+- **Ограничения не скрываю.** Описываю их в README, а не держу в голове.  
+  **I don’t hide limitations.** I describe them in the README instead of keeping them to myself.
 
 
 ## GitHub
@@ -36,7 +36,7 @@ I’m learning to code, vibe-coding, and making all kinds of things — bots, we
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&locale=ru">
-    <img height="165" alt="Статистика GitHub / GitHub stats" src="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=default&locale=ru">
+    <img alt="Статистика GitHub / GitHub stats" width="100%" src="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=default&locale=ru">
   </picture>
 </p>
 
