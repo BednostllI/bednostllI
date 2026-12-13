@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-art.jpg" alt="Аниме-персонаж смотрит на ночной город с фиолетовыми неоновыми огнями / Anime character overlooking a nighttime city with purple neon lights" width="100%">
+  <img src="assets/banner.svg" alt="Аниме-персонаж смотрит на ночной город с фиолетовыми неоновыми огнями / Anime character overlooking a nighttime city with purple neon lights" width="100%">
 </p>
 
 ## Обо мне / About

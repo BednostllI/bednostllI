@@ -1,49 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="400" viewBox="0 0 1500 400" role="img" aria-labelledby="title desc">
-  <title id="title">Kriptosha — Python · TypeScript · automation</title>
-  <desc id="desc">Anime-inspired night city in black and violet neon, with a hooded figure overlooking the skyline.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07060d"/><stop offset=".55" stop-color="#130b22"/><stop offset="1" stop-color="#080711"/></linearGradient>
-    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#e0a6ff"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
-    <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#171321"/><stop offset=".5" stop-color="#09080f"/><stop offset="1" stop-color="#241334"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#a855f7" stop-opacity=".52"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
-    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
-    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
-    <pattern id="rain" width="53" height="53" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><path d="M8 0v22M33 34v17" stroke="#d8b4fe" stroke-opacity=".22" stroke-width="1"/></pattern>
-  </defs>
-  <rect width="1500" height="400" fill="url(#bg)"/>
-  <ellipse cx="1120" cy="238" rx="420" ry="190" fill="url(#glow)" filter="url(#blur)"/>
-  <path d="M0 305 95 266l66 19 94-84 64 22 71-70 75 52 67-25 81 67 79-18 76 77 86-39 57 41 92-79 62 30 72-81 86 45 74-54 103 53v178H0Z" fill="#100b19" stroke="#54247b" stroke-opacity=".42" stroke-width="2"/>
-  <!-- distant towers -->
-  <g fill="#0b0912" stroke="#6d28d9" stroke-opacity=".45">
-    <path d="M724 400V135h73v265zM811 400V89h92v311zM916 400V177h62v223zM1000 400V117h92v283zM1104 400V66h104v334zM1220 400V154h79v246zM1311 400V102h96v298zM1418 400V190h82v210z"/>
-  </g>
-  <g fill="#c084fc" opacity=".66">
-    <path d="M741 158h8v19h-8zm24 0h8v19h-8zm66-43h9v20h-9zm26 0h9v20h-9zm-26 37h9v20h-9zm121 47h8v21h-8zm75-60h9v19h-9zm25 0h9v19h-9zm91-47h9v20h-9zm28 0h9v20h-9zm-28 45h9v20h-9zm91 39h9v20h-9zm104-57h9v20h-9zm28 0h9v20h-9z"/>
-  </g>
-  <!-- neon signs -->
-  <g fill="none" stroke="#d946ef" stroke-width="3" opacity=".9" filter="url(#soft)"><path d="M1028 206h42v41h-42zM1330 180h51v45h-51zM852 222h29v36h-29z"/></g>
-  <g fill="none" stroke="#d946ef" stroke-width="2" opacity=".8"><path d="M1028 206h42v41h-42zM1330 180h51v45h-51zM852 222h29v36h-29z"/></g>
-  <!-- rooftop foreground -->
-  <path d="M0 355h1500v45H0z" fill="#08070c"/><path d="M0 355h1500" stroke="#a855f7" stroke-opacity=".7" stroke-width="2"/>
-  <path d="M0 378h530M722 378h306M1190 378h310" stroke="#c084fc" stroke-opacity=".4" stroke-width="2"/>
-  <!-- anime-style hooded watcher silhouette -->
-  <g transform="translate(1140 107)">
-    <ellipse cx="85" cy="255" rx="145" ry="30" fill="#a855f7" opacity=".28" filter="url(#soft)"/>
-    <path d="M17 282q13-96 45-137l-12-38q-2-54 37-72 39 18 40 72l-14 38q44 54 54 137z" fill="url(#coat)" stroke="#7e3bb4" stroke-width="2"/>
-    <path d="M49 106q-4-58 38-78 44 22 40 79l-20 32H67z" fill="#09070e" stroke="#a855f7" stroke-width="2"/>
-    <path d="M62 112q25-22 52 0l-7 18H69z" fill="#22102e"/>
-    <path d="M74 119h9m12 0h9" stroke="#e879f9" stroke-width="3" stroke-linecap="round" filter="url(#soft)"/>
-    <path d="M66 148q21 17 45 0M61 175l28 47 28-47M89 222v57" fill="none" stroke="#5b2b77" stroke-width="2"/>
-    <path d="M25 220 0 266m145-47 27 46" stroke="#a855f7" stroke-opacity=".55" stroke-width="3"/>
-  </g>
-  <!-- atmospheric rain -->
-  <rect width="1500" height="400" fill="url(#rain)" opacity=".48"/>
-  <path d="M0 316q190-45 358 5t324-4 352 4 466-12" fill="none" stroke="#c084fc" stroke-opacity=".18" stroke-width="2"/>
-  <!-- typography panel -->
-  <path d="M94 94h520l25 25v166H94z" fill="#090710" fill-opacity=".78" stroke="#8b42c4" stroke-opacity=".5"/>
-  <path d="M94 94h6v191h-6z" fill="#c084fc"/>
-  <text x="132" y="177" fill="url(#shine)" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="2">Kriptosha</text>
-  <text x="135" y="220" fill="#f4e8ff" font-family="Segoe UI,Arial,sans-serif" font-size="23" letter-spacing="3">PYTHON  ·  TYPESCRIPT</text>
-  <text x="135" y="254" fill="#c4b5fd" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="4">AUTOMATION</text>
-  <path d="M135 271h194" stroke="#d946ef" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="400" viewBox="0 0 1500 400">
+<defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#09070f"/><stop offset="1" stop-color="#160b25"/></linearGradient><linearGradient id="n" x2="1"><stop stop-color="#e879f9"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<rect width="1500" height="400" fill="url(#b)"/><ellipse cx="1100" cy="250" rx="470" ry="190" fill="#7e22ce" opacity=".3" filter="url(#g)"/>
+<g fill="#0b0911" stroke="#7132a8" stroke-opacity=".55"><path d="M0 260 100 220 210 254 300 176 410 243 510 196 590 246 680 207 780 260V400H0zM700 400V150h90v250m20 0V85h105v315m25 0V185h85v215m20 0V120h110v280m25 0V65h120v335m20 0V150h110v250m25 0V108h100v292m20 0V180h90v220"/></g>
+<g fill="#d8b4fe" opacity=".62"><path d="M720 180h8v20h-8m28 12h8v20h-8m82-100h9v21h-9m30 34h9v21h-9m112 25h9v20h-9m66-90h9v20h-9m30 20h9v20h-9m120-75h9v20h-9m30 32h9v20h-9m95 18h9v20h-9m68-85h9v20h-9"/></g>
+<g fill="none" stroke="#e879f9" opacity=".85"><path d="M1000 200h54v45h-54zm270-38h60v50h-60zm-410 72h36v34h-36" stroke-width="3"/></g>
+<path d="M0 355h1500v45H0" fill="#07060b" stroke="#a855f7" stroke-width="2"/>
+<!-- anime-style watcher -->
+<g transform="translate(1150 90)"><path d="M15 300q10-105 55-145l-12-45q0-56 46-78 47 23 47 78l-15 45q48 54 62 145z" fill="#0b0910" stroke="#8b45be" stroke-width="3"/><path d="M59 119q-5-65 45-86 53 25 47 88l-25 36H78z" fill="#07060a" stroke="#a855f7" stroke-width="2"/><path d="M78 139q25-20 52 0" fill="none" stroke="#f0abfc" stroke-width="3"/><path d="M57 182l47 55 50-55m-50 55v56" fill="none" stroke="#572978" stroke-width="3"/></g>
+<path d="M0 0h620v400H0z" fill="#07060b" opacity=".74"/><path d="M96 100h6v200h-6" fill="#d946ef"/><text x="132" y="188" fill="url(#n)" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="2">Kriptosha</text><text x="137" y="236" fill="#f3e8ff" font-family="Arial,sans-serif" font-size="23" letter-spacing="3">PYTHON · TYPESCRIPT</text><text x="137" y="274" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">AUTOMATION</text><path d="M137 292h220" stroke="#d946ef" stroke-width="2"/>
+<path d="M20 20l-10 40m95-50-18 60m210-62-14 48m75-36-12 42m186-50-20 64m420-45-14 44m190-60-20 70m240-50-12 45" stroke="#d8b4fe" stroke-opacity=".2"/>
 </svg>
