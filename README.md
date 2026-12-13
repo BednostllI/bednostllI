@@ -4,9 +4,9 @@
 
 ## Обо мне / About
 
-Учусь программировать, экспериментирую с вайб-кодингом и делаю разное: ботов, сайты, скрипты и всё, что кажется интересным. Берусь и за коммерческие заказы. В профиле делюсь своими проектами и экспериментами.
+Учусь программировать, экспериментирую с вайб-кодингом и делаю разное: ботов, сайты, скрипты и всё, что кажется интересным. Берусь и за коммерческие заказы.
 
-I’m learning to code, experimenting with vibe coding, and building all kinds of things: bots, websites, scripts, and whatever else catches my interest. I also take on paid projects. Here I share my projects and experiments.
+I’m learning to code, experimenting with vibe coding, and building all kinds of things: bots, websites, scripts, and whatever else catches my interest. I also take on paid projects.
 
 ## Стек / Stack
 
