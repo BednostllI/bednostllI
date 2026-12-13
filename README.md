@@ -6,7 +6,7 @@
 
 Учусь кодить, вайбкодю и делаю разное — ботов, сайты, скрипты и всё, что покажется интересным. Берусь и за коммерческие заказы. В профиле — мои проекты и эксперименты.
 
-I’m learning to code, vibe-coding, and building all kinds of things — bots, websites, scripts, and whatever else seems interesting. I’m open to paid work too. This profile is where I share my projects and experiments.
+I’m learning to code, vibe-coding, and making all kinds of things — bots, websites, scripts, and whatever else seems interesting. I take on paid projects too. This profile is where I share my projects and experiments.
 
 ## Стек / Stack
 
@@ -23,18 +23,20 @@ I’m learning to code, vibe-coding, and building all kinds of things — bots, 
 
 ## Подход / Approach
 
-- **Конкретика вместо общих слов.** Если что-то не проверено или не работает — так и написано.
-- **Сначала рабочая версия, потом улучшения.** Без преждевременной архитектуры.
-- **Ограничения видны.** В README, а не только в голове автора.
+- **Конкретика вместо общих слов.** Если что-то не проверено или не работает — так и написано.  
+  **Straightforward, not vague.** If something hasn’t been tested or doesn’t work, I say so.
+- **Сначала рабочая версия, потом улучшения.** Без преждевременной архитектуры.  
+  **Working version first, improvements later.** No overengineering before it’s needed.
+- **Ограничения видны.** В README, а не только в голове автора.  
+  **Limitations are out in the open.** In the README, not just in my head.
 
-> **Concrete over vague.** If something is unverified or broken, it says so. **Working first, polish later.** No premature architecture. **Limitations are visible** in the README, not just in the author's head.
 
 ## GitHub
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&locale=ru">
-    <img height="165" alt="Статистика GitHub" src="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=default&locale=ru">
+    <img height="165" alt="Статистика GitHub / GitHub stats" src="https://github-readme-stats.vercel.app/api?username=BednostllI&show_icons=true&hide_border=true&rank_icon=github&theme=default&locale=ru">
   </picture>
 </p>
 
