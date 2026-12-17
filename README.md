@@ -37,11 +37,11 @@ I’m learning to code, experimenting with vibe coding, and building all kinds o
 </p>
 
 <p align="center">
-  <img alt="График активности / Contribution graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BednostllI&bg_color=000000&color=ff69b4&line=ff1493&point=ffd6e9&area=true&area_color=ff69b4&hide_border=true&custom_title=Contribution%20Graph">
+  <img alt="График активности / Contribution graph" width="100%" src="https://ghchart.rshah.org/ff69b4/BednostllI">
 </p>
 
 <p align="center">
-  <img alt="Змейка поедает мои коммиты / Snake eating my contributions" width="100%" src="https://raw.githubusercontent.com/BednostllI/BednostllI/output/github-contribution-grid-snake.svg">
+  <img alt="Змейка поедает мои коммиты / Snake eating my contributions" width="100%" src="https://raw.githubusercontent.com/BednostllI/BednostllI/output/snake.svg">
 </p>
 
 <!--
